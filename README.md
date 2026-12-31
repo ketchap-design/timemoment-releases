@@ -2,7 +2,10 @@
 
 지준호님이 직접 만든 안드로이드 전용 카메라 앱 **타임모먼트(TimeMoment)** 공식 APK 배포 저장소입니다. (Android 10 이상 / 아이폰·iOS 미지원)
 
-- **최신 버전**: [v2.3 다운로드](https://github.com/ketchap-design/timemoment-releases/releases/latest)
-- **전체 버전**: [Releases](https://github.com/ketchap-design/timemoment-releases/releases)
-- 광고·추적·악성 코드·개인정보 수집 전혀 없는 순수 카메라 앱입니다.
-- 촬영한 사진·영상은 휴대폰 내부(`DCIM/TimelyPortrait`, `Movies/TimeMoment`)에만 저장됩니다.
+광고·추적·악성 코드·개인정보 수집이 전혀 없는 순수 카메라 앱이며, 촬영한 사진·영상은 휴대폰 내부(`DCIM/TimelyPortrait`, `Movies/TimeMoment`)에만 저장됩니다.
+
+## 버전별 직접 다운로드
+- **v2.3 (Build 14 · 최신)**: [TimeMoment-v2.3.apk 다운로드](https://github.com/ketchap-design/timemoment-releases/raw/main/releases/TimeMoment-v2.3.apk) — 동영상 타임스탬프 실시간 인코딩 ON/OFF
+- **v2.2 (Build 13)**: [TimeMoment-v2.2.apk 다운로드](https://github.com/ketchap-design/timemoment-releases/raw/main/releases/TimeMoment-v2.2.apk) — 사진·동영상 모드 전환 & FHD MP4 녹화
+- **v2.1 (Build 12)**: [TimeMoment-v2.1.apk 다운로드](https://github.com/ketchap-design/timemoment-releases/raw/main/releases/TimeMoment-v2.1.apk) — 설정 내 '무음 촬영(셔터 소리 끄기)' 스위치
+- **v2.0 (Build 11)**: [TimeMoment-v2.0.apk 다운로드](https://github.com/ketchap-design/timemoment-releases/raw/main/releases/TimeMoment-v2.0.apk) — 정식 브랜드·올레드 아이콘·순백색 타임스탬프·보케 3단계·EXIF 사진 편집
