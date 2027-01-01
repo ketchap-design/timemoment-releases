@@ -5,7 +5,8 @@
 광고·추적·악성 코드·개인정보 수집이 전혀 없는 순수 카메라 앱이며, 촬영한 사진·영상은 휴대폰 내부(`DCIM/TimelyPortrait`, `Movies/TimeMoment`)에만 저장됩니다.
 
 ## 버전별 직접 다운로드
-- **v2.4 (Build 15 · 최신)**: [TimeMoment-v2.4.apk 다운로드](https://github.com/ketchap-design/timemoment-releases/raw/main/releases/TimeMoment-v2.4.apk) — 동영상 타임스탬프 180° 거꾸로 회전·위치 오류 수정 & 전면 카메라 반전(`isMirroring`) 대응
+- **v2.5 (Build 16 · 최신)**: [TimeMoment-v2.5.apk 다운로드](https://github.com/ketchap-design/timemoment-releases/raw/main/releases/TimeMoment-v2.5.apk) — 원본 앱 타임스탬프 정밀 보정 (윗줄 날짜 비율·간격, 숫자·콜론 비대칭 간격, 줄 간격, 정확한 중앙 정렬)
+- **v2.4 (Build 15)**: [TimeMoment-v2.4.apk 다운로드](https://github.com/ketchap-design/timemoment-releases/raw/main/releases/TimeMoment-v2.4.apk) — 동영상 타임스탬프 180° 거꾸로 회전·위치 오류 수정 & 전면 카메라 반전(`isMirroring`) 대응
 - **v2.3 (Build 14)**: [TimeMoment-v2.3.apk 다운로드](https://github.com/ketchap-design/timemoment-releases/raw/main/releases/TimeMoment-v2.3.apk) — 동영상 타임스탬프 실시간 인코딩 ON/OFF
 - **v2.2 (Build 13)**: [TimeMoment-v2.2.apk 다운로드](https://github.com/ketchap-design/timemoment-releases/raw/main/releases/TimeMoment-v2.2.apk) — 사진·동영상 모드 전환 & FHD MP4 녹화
 - **v2.1 (Build 12)**: [TimeMoment-v2.1.apk 다운로드](https://github.com/ketchap-design/timemoment-releases/raw/main/releases/TimeMoment-v2.1.apk) — 설정 내 '무음 촬영(셔터 소리 끄기)' 스위치
